@@ -1,8 +1,5 @@
 # ⌚ Neurolex: Akıllı Saat Tabanlı Erteleme ve Stres Yönetim Asistanı
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 > **📽️ [Proje Arayüz Videosunu İzle (Demo)](https://drive.google.com/file/d/1ILQGsIlqzhZ74MhJ7uXUHg4MKnDE0-ga/view?usp=sharing)**
 
 > **TÜBİTAK 2209-A Üniversite Öğrencileri Araştırma Projeleri Destekleme Programı** kapsamında desteklenmektedir.
